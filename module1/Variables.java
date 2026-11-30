@@ -1,3 +1,5 @@
+package module1;
+
 public class Variables {
     public static void main(String[] args) {
         // Whole numbers
